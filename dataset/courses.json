@@ -1,0 +1,12 @@
+[
+  { "course_name": "Python for Data Science", "skill": "Python", "difficulty": "Beginner", "platform": "Coursera", "rating": 4.8 },
+  { "course_name": "Advanced React Patterns", "skill": "React", "difficulty": "Advanced", "platform": "Udemy", "rating": 4.7 },
+  { "course_name": "Machine Learning A-Z", "skill": "Machine Learning", "difficulty": "Intermediate", "platform": "Udemy", "rating": 4.6 },
+  { "course_name": "Deep Learning Specialization", "skill": "Deep Learning", "difficulty": "Advanced", "platform": "Coursera", "rating": 4.9 },
+  { "course_name": "Web Development Bootcamp", "skill": "Web Development", "difficulty": "Beginner", "platform": "Udemy", "rating": 4.5 },
+  { "course_name": "Data Structures and Algorithms", "skill": "Computer Science", "difficulty": "Intermediate", "platform": "Coursera", "rating": 4.8 },
+  { "course_name": "Introduction to SQL", "skill": "SQL", "difficulty": "Beginner", "platform": "Khan Academy", "rating": 4.4 },
+  { "course_name": "Cloud Computing with AWS", "skill": "Cloud", "difficulty": "Intermediate", "platform": "A Cloud Guru", "rating": 4.7 },
+  { "course_name": "Cybersecurity Fundamentals", "skill": "Cybersecurity", "difficulty": "Beginner", "platform": "Cybrary", "rating": 4.3 },
+  { "course_name": "UI/UX Design Essentials", "skill": "Design", "difficulty": "Beginner", "platform": "Skillshare", "rating": 4.6 }
+]

@@ -1,0 +1,5 @@
+{
+  "name": "SkillPath AI",
+  "description": "AI-powered learning performance tracker for students with personalized feedback and project recommendations.",
+  "requestFramePermissions": ["notifications"]
+}
